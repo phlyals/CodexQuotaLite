@@ -1,0 +1,14 @@
+.DS_Store
+*.swp
+*.swo
+*.o
+*.dSYM/
+build/
+dist/
+codex-quota-menubar
+codex-quota-menubar.new
+__pycache__/
+*.pyc
+quota.json
+notify_state.json
+prefs.json
